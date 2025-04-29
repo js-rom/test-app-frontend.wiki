@@ -1,6 +1,6 @@
 Añadimos en la raiz del proyecto An gular un dockerfile con el siguiete contenido:
 
-```sh
+```dockerfile
 # Etapa de construcción
 FROM node:22.13.1-alpine AS build
 WORKDIR /app
