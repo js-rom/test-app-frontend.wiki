@@ -3,3 +3,4 @@
   * [Dokerfile](https://github.com/js-rom/test-app-frontend/wiki/Dockerfile)
   * [Entorno de Desarrollo](https://github.com/js-rom/test-app-frontend/wiki/Entorno-de-desarrollo)
   * [Entorno de producción](https://github.com/js-rom/test-app-frontend/wiki/Entorno-de-producci%C3%B3n)
+  * [Despliegue Continuo](https://github.com/js-rom/test-app-frontend/wiki/Despliegue-Continuo)
