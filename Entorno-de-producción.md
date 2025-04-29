@@ -71,6 +71,16 @@ RUN npm run build-prod
 **Explicación:**
 Ejecuta el script build-prod definido en el package.json, que normalmente lanza ng build --configuration production. Esto compila el proyecto Angular en modo producción, generando los archivos estáticos optimizados dentro del directorio dist/.
 
+package.json
+```json
+
+  "scripts": {
+    "build-prod": "ng build --configuration production",
+    ...
+  },
+
+```
+
 ## Etapa de runtime con un servidor ligero (Ngin
 
 Esta segunda etapa del Dockerfile toma los archivos ya compilados de Angular y los sirve como contenido estático usando Nginx, ideal para producción.
