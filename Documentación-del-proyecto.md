@@ -1,4 +1,3 @@
-# Documentación del proyecto
 
 Proyecto fin de ciclo FP Desarrollo de Aplicaciones Web
 
