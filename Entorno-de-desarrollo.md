@@ -98,3 +98,18 @@ Esto lanza ng serve, que:
 - No hace optimizaciones.
 - Sirve la aplicación con recarga en caliente (hot reload).
 - No realiza reemplazo de archivos como environment.prod.ts.
+
+Por ultimo, modificamos el archivo packege.json para mapear el puerto del host por defecto a 4200:
+```json
+  "scripts": {
+
+    "start": "ng serve --host 0.0.0.0 --port 4200",
+
+  },
+```
+--host 0.0.0.0
+Hace que la aplicación sea accesible desde fuera del contenedor o la máquina local, es decir, acepta conexiones de cualquier IP.
+Útil, por ejemplo, cuando corres Angular dentro de un contenedor Docker y quieres acceder desde el navegador de tu máquina.
+
+--port 4200
+Especifica el puerto donde correrá el servidor (por defecto ya es 4200, pero aquí se declara explícitamente).
