@@ -87,12 +87,9 @@ Ejecuta el script build-prod definido en el package.json, que normalmente lanza 
 
 ### Etapa de construcción
 
+Esta segunda etapa del Dockerfile toma los archivos ya compilados de Angular y los sirve como contenido estático usando Nginx, ideal para producción.
+
 donde:
-
-
-COPY --from=build /app/dist/betca-tpv-angular/browser/ ./
-EXPOSE 80
-CMD ["nginx", "-g", "daemon off;"]
 
 ```dockerfile
 
@@ -100,8 +97,49 @@ FROM nginx:stable-alpine
 
 ```
 
+**Explicación:**
+Usa la imagen oficial de Nginx basada en Alpine Linux (ligera y rápida). Es ideal para servir aplicaciones Angular, ya que solo se necesitan archivos estáticos (HTML, CSS, JS) y no se requiere un servidor Node.js en producción.
+
 ```dockerfile
 
 WORKDIR /usr/share/nginx/html
 
 ```
+
+**Explicación:**
+Establece el directorio de trabajo en la carpeta por defecto donde Nginx busca los archivos que va a servir. Esta es la ubicación estándar para los archivos públicos en Nginx.
+
+```dockerfile
+
+COPY --from=build /app/dist/betca-tpv-angular/browser/ ./
+
+```
+
+**Explicación:**
+Copia los archivos compilados de Angular desde la etapa de construcción (build) al directorio de Nginx.
+
+- /app/dist/betca-tpv-angular/browser/ es donde Angular genera los archivos estáticos tras el ng build.
+
+- ./ indica que esos archivos se copian al WORKDIR, es decir, /usr/share/nginx/html.
+
+Esto permite que Nginx sirva la aplicación Angular como un sitio web estático.
+
+```dockerfile
+
+EXPOSE 80
+
+```
+
+**Explicación:**
+Declara que el contenedor escuchará en el puerto 80, el puerto estándar HTTP, aunque esto no abre el puerto por sí solo (eso lo hace el motor Docker con la opción -p o --publish).
+
+```dockerfile
+
+CMD ["nginx", "-g", "daemon off;"]
+
+```
+
+**Explicación:**
+Indica el comando que se ejecuta cuando el contenedor se inicia.
+- "nginx" lanza el servidor.
+- "-g", "daemon off;" es necesario para mantener Nginx en primer plano dentro del contenedor (sin esto, el contenedor se detendría inmediatamente).
