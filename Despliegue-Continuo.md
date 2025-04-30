@@ -233,4 +233,42 @@ Este workflow:
 
 ### Configuración de Github
 
+Para la ejecución del paso 5 anterior necesitamos hacer la siguiente configuracion en Github:
+1. Se crea un token de acceso personal en el perfil de la cuanta de GitHub con los permisos: write:packages & read:packages delete:packages & repo.
+
+  - Ve a tu [GitHub Personal Access Tokens](https://github.com/settings/tokens?type=beta) (preferiblemente usa la versión "Fine-grained tokens").
+  - Haz clic en "Generate new token".
+  - Asigna un nombre, por ejemplo: ghcr-push-token.
+  - Genera el token y guárdalo. Solo se muestra una vez.
+
+  ![image](https://github.com/user-attachments/assets/f5b6b36b-6897-417f-b0de-a69fc1b29963)
+
+  ![image](https://github.com/user-attachments/assets/ac5352d2-f804-46fb-ab53-0d39544faa60)
+
+2. Se crea una variable de entorno en el repositorio con el token: DOCKER_REGISTRY_TOKEN conteniendo el token generado en el paso anterior.
+
+  - Ve al repositorio en GitHub.
+  - Entra en: Settings → Secrets and variables → Actions → New repository secret.
+  - Crea un secret con nombre: DOCKER_REGISTRY_TOKEN
+  - Pega el token generado en el campo de valor.
+
+  ![image](https://github.com/user-attachments/assets/10cc99e8-3276-41de-ad6d-9859863e9014)
+
 ### Configuración de Render (Cloud provider)
+
+[Render](https://render.com/)
+
+Render:
+- Soporta Despliegue Continuo: GitHub, GitLab & Bitbucket
+- Se pueden crear distintos tipos de servicios: Web estática, Servicio Web, DataBase (PostgreSQL, MySQL, MongoDB)…
+- Soporta varios lenguajes: Node.js, Python, Ruby, Go… (~~Java~~) & Docker image
+
+1. Elegimos el tipo de proyecto:
+![image](https://github.com/user-attachments/assets/46d5a6fd-58e4-487b-b463-ce8d828ec259)
+
+2. elegimos la capa gratuita
+3. configuramois el proveedro de git a github
+4. le damos acceso al repositorio
+5. desplegamos, si hemos subido a gitbu previamnte el proyecto con el dockerfile el despliegue debería de ir satisfactoriamente.
+6. En Render, en la Settings del repositorio, se debe mirar el Deploy Hook y copiar el token de acceso.
+7. Crear en el repositorio, en Secrets and variable, en Actions, un new repository secret con el token llamado DEPLOY_HOOK_TOKEN
