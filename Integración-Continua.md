@@ -22,6 +22,42 @@ Cada vez que se realiza un commit o push, un sistema automatizado (como GitHub A
 
 6. Facilita DevOps y despliegue continuo: CI es un paso clave previo a CD (Entrega/Despliegue Continuo), donde los cambios pueden llegar automáticamente a producción si pasan todas las validaciones.
 
+# Nuestras Herramientas
+
+Para hacer nuestro flujo CI haremos uso de git, Github, npm, GithubActions y SonarCloud.
+
+Cada vez que hagamos un push a la rama develop saltará el proceso de integración continua en el que Github Actions creará un ambiente Node, ejecutará con npm los test unitarios y de integración, se analizará la calidad del código y la cobertura con SonarCloud. finalmente dejaremos preparado en el readme.md un badge con el estado del proceso.
+
+# Configuracion de Github Actions
+
+```yaml
+name: CI
+on:
+  push:
+    branches:
+      - develop
+jobs:
+  ci:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.13.1
+      - name: Install dependencies
+        run: npm ci
+      - name: Build Angular App
+        run: npm run-script build-prod  # package.json -> "scripts"
+      - name: Tests
+        run: npm run-script test-ci  # package.json -> "scripts"
+      - name: SonarCloud Scan
+        if: success()
+        uses: SonarSource/sonarcloud-github-action@master # file: sonar-project.properties
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+```
+
 # Configuracion en sonarcloud
 
 ## Creamos nuevo proyecto en sonarcloud.io
