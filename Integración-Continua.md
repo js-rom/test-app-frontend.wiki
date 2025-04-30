@@ -1,3 +1,27 @@
+# ¿Qué es la Integración Continua (CI - Continuous Integration)?
+
+La Integración Continua es una práctica del desarrollo de software que consiste en fusionar con frecuencia (idealmente varias veces al día) los cambios realizados por distintos desarrolladores en una rama compartida del repositorio.
+
+Cada vez que se realiza un commit o push, un sistema automatizado (como GitHub Actions, Jenkins, GitLab CI, etc.) se encarga de:
+- Descargar el código fuente.
+- Compilarlo.
+- Ejecutar pruebas automáticas.
+- Verificar calidad de código.
+- Generar artefactos (por ejemplo, archivos .jar, imágenes Docker, etc.).
+
+# Ventajas de la Integración Continua
+1. Detección temprana de errores: los errores se detectan justo después de que se introducen, lo que reduce el coste de arreglarlos.
+
+2. Entrega más rápida y frecuente: al automatizar pruebas y builds, el equipo puede entregar funcionalidades más rápido.
+
+3. Menos conflictos de integración: al integrar código constantemente, se evitan los "infiernos de integración" que surgen cuando los cambios se acumulan por días o semanas.
+
+4. Mejora en la calidad del código: las pruebas automáticas y herramientas de análisis (como SonarQube) permiten mantener altos estándares de calidad.
+
+5. Transparencia en el estado del proyecto: cualquier miembro del equipo puede saber si el proyecto está en buen estado solo con mirar el estado del último build.
+
+6. Facilita DevOps y despliegue continuo: CI es un paso clave previo a CD (Entrega/Despliegue Continuo), donde los cambios pueden llegar automáticamente a producción si pasan todas las validaciones.
+
 # Configuracion en sonarcloud
 
 ## Creamos nuevo proyecto en sonarcloud.io
