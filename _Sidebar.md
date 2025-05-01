@@ -4,7 +4,6 @@
 
 ## 🚀 Introducción
 - [Bienvenida](https://github.com/js-rom/test-app-frontend/wiki)
-- Descripción del Proyecto
 
 ## 🛠️ Ecosistema Software - Devops
 - [Perfiles de entorno](https://github.com/js-rom/test-app-frontend/wiki/Perfiles-de-entorno)
