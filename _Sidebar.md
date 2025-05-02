@@ -17,7 +17,8 @@
 
 ## 🧱 [Arquitectura](https://github.com/js-rom/test-app-frontend/wiki/Arquitectura)
 - [Arquitectura del proyecto](https://github.com/js-rom/test-app-frontend/wiki/Arquitectura-del-proyecto)
-- Complejidad y reutilización.
+- Gestión de la complejidad y reutilización.
+- Reutilización por composición.
 
 
 📎 [Volver al repositorio](https://github.com/js-rom/test-app-frontend)
