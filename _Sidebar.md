@@ -5,7 +5,7 @@
 ## 🚀 Introducción
 - [Bienvenida](https://github.com/js-rom/test-app-frontend/wiki)
 
-## 🛠️ Ecosistema Software - Devops
+## 🛠️ [Ecosistema Software - Devops](https://github.com/js-rom/test-app-frontend/wiki/Ecosistema-Software-%E2%80%90-Devops)
 - [Perfiles de entorno](https://github.com/js-rom/test-app-frontend/wiki/Perfiles-de-entorno)
 - [Dokerfile](https://github.com/js-rom/test-app-frontend/wiki/Dockerfile)
 - [Entorno de Desarrollo](https://github.com/js-rom/test-app-frontend/wiki/Entorno-de-desarrollo)
@@ -14,5 +14,10 @@
 - [Integración Continua](https://github.com/js-rom/test-app-frontend/wiki/Integraci%C3%B3n-Continua)
 
 ---
+
+## 🧱 [Arquitectura](https://github.com/js-rom/test-app-frontend/wiki/Arquitectura)
+- [Arquitectura del proyecto](https://github.com/js-rom/test-app-frontend/wiki/Arquitectura-del-proyecto)
+- Complejidad y reutilización.
+
 
 📎 [Volver al repositorio](https://github.com/js-rom/test-app-frontend)
