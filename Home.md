@@ -27,3 +27,7 @@ Esta aplicacion es el Front-end del proyecto final para el ciclo superior de Des
 - Realizar los cuestionarios disponibles
 - Consultar sus calificaciones
 - Revisar cuestionarios ya realizados
+
+## Domain Model
+
+![domain-model](https://github.com/user-attachments/assets/5a80d0ab-3606-4db0-8a0f-f74e17e97701)
