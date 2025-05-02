@@ -1,3 +1,5 @@
+[commit del código](https://github.com/js-rom/test-app-frontend/tree/3ce06ed518ec50b49e471b6af8f21066f31de32f)
+
 Proponer y seguir las pautas marcadas por la arquitectura es clave para mantener escalabilidad, mantenibilidad y calidad del código a medida que crece tu aplicación. Aquí te explico las razones más importantes:
 
 1. Escalabilidad: Una buena arquitectura permite organizar el proyecto por módulos, componentes y servicios, haciendo que sea fácil de extender sin generar caos.
