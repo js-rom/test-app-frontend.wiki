@@ -1,5 +1,8 @@
 # Iteration 2
 
+- story: Questionaire Management (CRUD)
+- Main actor: Admin
+
 ❓ ¿Alguna vez te has encontrado con un componente Angular que empieza simple... pero pronto se convierte en una maraña de ifs, flags y estados imposibles de mantener?
 
 Estaba desarrollando un componente que es un cuestionario tipo test, concretemente estaba centrado en la creación de dichos cuestionarios con sus preguntas y diferentes opciones de respuesta.
