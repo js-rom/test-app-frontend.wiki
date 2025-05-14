@@ -20,5 +20,7 @@
 - [Gestión de la complejidad y reutilización](https://github.com/js-rom/test-app-frontend/wiki/Gesti%C3%B3n-de-la-complijidad-y-reutilizaci%C3%B3n)
 - Reutilización por composición.
 
+## 🧱 [Features](https://github.com/js-rom/test-app-frontend/wiki/Features)
+- [(Admin) Gestionar cuestionarios](https://github.com/js-rom/test-app-frontend/wiki/Gestionar-cuestionarios)
 
 📎 [Volver al repositorio](https://github.com/js-rom/test-app-frontend)
