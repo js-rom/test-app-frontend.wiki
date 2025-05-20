@@ -25,6 +25,7 @@ Llegué a dos posibles soluciones:
 Finalmente decidí que la solución mas limpia era implementar un patrón estado. De esta manera, el componente solo se responsabiliza de delegar la realización de cada operación a diferentes objetos estado (escenarios), que se responsabilizan por separado del algoritmo a seguir para realizar cada actividad dependiendo del estado del componente 
 (creación/memoria o edición/http).
 
-![class-diagram](https://github.com/user-attachments/assets/94a64730-0af6-4289-99dd-25c0ec86346a)
 
-[class-diagram.txt](https://github.com/user-attachments/files/20209954/class-diagram.txt)
+![class-diagram](https://github.com/user-attachments/assets/442bf2ea-699b-415d-b6e8-0d26153bb685)
+
+[class-diagram.txt](https://github.com/user-attachments/files/20353798/class-diagram.txt)
